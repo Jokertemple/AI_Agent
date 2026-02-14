@@ -1,0 +1,2 @@
+*.bin_1.0.0.0 filter=lfs diff=lfs merge=lfs -text
+*.weight filter=lfs diff=lfs merge=lfs -text

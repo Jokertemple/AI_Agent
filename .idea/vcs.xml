@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/models/Qwen2.5-1.5B-Instruct-MNN" vcs="Git" />
+  </component>
+</project>

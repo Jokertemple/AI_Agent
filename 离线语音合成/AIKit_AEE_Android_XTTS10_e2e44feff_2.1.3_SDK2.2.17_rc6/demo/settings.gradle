@@ -1,0 +1,2 @@
+rootProject.name = "AEESDKDemo"
+include ':app'

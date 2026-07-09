@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SparkChainDemo</string>
+    <string name="appid">a1d235e3</string>
+    <string name="apiSecret">MTQxNjFlNjRlMDUyOTE5NDI3OWVmOTgx</string>
+    <string name="apikey">b9ea19a051aa34e7749579da9464ea33</string>
+    <string name="RAASRAPIKEY"></string>
+    <string name="RTASRAPIKEY"></string>
+    <string name="TTS_TEXT">科大讯飞成立于1999年，总部位于合肥，是中国人工智能领域领军企业，专注智能语音、自然语言处理及认知智能技术研发。其语音合成、语音识别等核心能力国际领先，产品覆盖教育、医疗、办公等领域，赋能全球开发者超600万，系亚太地区最具价值AI企业之一。</string>
+</resources>

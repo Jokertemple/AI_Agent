@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="12dp"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:background="@drawable/btn_white_solid_gray_stoke_999_radius_shape"
+        android:layout_marginTop="12dp"
+        android:gravity="center_vertical"
+        android:layout_gravity="center_vertical"
+        android:layout_marginLeft="12dp"
+        android:layout_marginRight="12dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tv_path"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_marginLeft="6dp"
+            android:hint="请选择需要识别的音频..."
+            android:textSize="14sp"
+            android:textColor="@color/black_text"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/tv_load_audio"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:text="传入音频"
+            android:paddingLeft="6dp"
+            android:paddingRight="6dp"
+            android:paddingTop="3dp"
+            android:paddingBottom="3dp"
+            android:layout_marginRight="12dp"
+            android:background="@drawable/btn_gray_999_radius_shape"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_marginTop="24dp"
+        android:textColor="@color/white"
+        android:id="@+id/tv_start"
+        android:background="@drawable/btn_blue_999_radius_shape"
+        android:text="开始执行"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp"
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>

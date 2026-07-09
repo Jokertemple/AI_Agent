@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AIKit Demo</string>
+    <string name="appId">appId</string>
+    <string name="apiKey">apiKey</string>
+    <string name="apiSecret">apiSecret</string>
+    <string name="workDir">/sdcard/iflytek/</string>
+</resources>

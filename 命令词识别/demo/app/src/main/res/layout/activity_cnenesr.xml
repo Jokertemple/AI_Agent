@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:orientation="horizontal">
+        <TextView
+            android:id="@+id/cee_tv_db"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:gravity="left"
+            android:textColor="#030303"
+            android:padding="12dp"
+            android:text="当前分贝:"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_marginLeft="12dp"
+        android:layout_marginRight="12dp"
+        android:background="#CCCCCC"
+        android:layout_height="1dp"/>
+
+    <RadioGroup
+        android:id="@+id/cee_rb_languageType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="12dp"
+        android:orientation="horizontal">
+        <TextView
+            android:text="语种:"
+            android:textColor="@color/black_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <RadioButton
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:checked="true"
+            android:text="中文"
+            android:textSize="12dp"
+            android:id="@+id/cee_rb_cn"
+            android:textColor="@color/black_text"/>
+
+        <RadioButton
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:checked="false"
+            android:text="英文"
+            android:textSize="12dp"
+            android:id="@+id/cee_rb_en"
+            android:textColor="@color/black_text"/>
+    </RadioGroup>
+
+    <TextView
+        android:text="上传语法文件"
+        android:textColor="@color/black_text"
+        android:layout_marginLeft="12dp"
+        android:layout_marginTop="12dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:background="@drawable/btn_white_solid_gray_stoke_999_radius_shape"
+        android:layout_marginTop="12dp"
+        android:gravity="center_vertical"
+        android:layout_gravity="center_vertical"
+        android:layout_marginLeft="12dp"
+        android:layout_marginRight="12dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/cee_tv_fsapath"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:background="@null"
+            android:layout_marginLeft="6dp"
+            android:hint="请选择语法文件"
+            android:textSize="14sp"
+            android:textColor="@color/black_text"
+            android:layout_height="wrap_content"/>
+
+
+        <TextView
+            android:id="@+id/cee_tv_load_fsa"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:text="上传文件"
+            android:paddingLeft="6dp"
+            android:paddingRight="6dp"
+            android:paddingTop="3dp"
+            android:paddingBottom="3dp"
+            android:layout_marginRight="12dp"
+            android:background="@drawable/btn_gray_999_radius_shape"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+
+    </LinearLayout>
+
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/cee_tl_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:layout_marginTop="12dp"
+        app:tabSelectedTextColor="#1E90FF"
+        app:tabMinWidth="120dp"
+
+        app:tabTextColor="#030303"
+        app:tabIndicatorHeight="2dp"
+        app:tabTextAppearance="@style/TabLayoutTextStyle"/>
+
+
+    <com.iflytek.aeesdkdemo.esr.MyViewPager
+        android:id="@+id/cee_vp_pager"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:background="@color/gray_background"
+        android:layout_height="0dp"
+        android:layout_margin="6dp"
+        android:layout_weight="1">
+
+
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/cee_nsv_scroll"
+            android:layout_width="match_parent"
+            android:scrollbars="none"
+            android:layout_margin="6dp"
+            android:layout_height="wrap_content">
+            <TextView
+                android:id="@+id/cee_tv_content"
+                android:textColor="@color/black_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+        </androidx.core.widget.NestedScrollView>
+    </FrameLayout>
+
+
+
+
+</LinearLayout>

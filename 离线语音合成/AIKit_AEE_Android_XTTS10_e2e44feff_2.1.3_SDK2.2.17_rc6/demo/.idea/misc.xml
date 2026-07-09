@@ -1,0 +1,46 @@
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/work/HY_AEE/demo-master/app/src/main/res/layout/activity_edbusiness.xml" value="0.371875" />
+        <entry key="..\:/work/HY_AEE/demo-master/app/src/main/res/layout/activity_vc.xml" value="0.33605072463768115" />
+        <entry key="..\:/work/HY_AEE/demo-master/app/src/main/res/layout/activity_xtts30.xml" value="0.12092391304347826" />
+        <entry key="..\:/work/general/111/general_demo/demo/app/src/main/res/drawable/btn_blue_6_radius_shape.xml" value="0.25" />
+        <entry key="..\:/work/general/111/general_demo/demo/app/src/main/res/drawable/btn_blue_999_radius_shape.xml" value="0.25" />
+        <entry key="..\:/work/general/111/general_demo/demo/app/src/main/res/drawable/btn_blue_background.xml" value="0.25" />
+        <entry key="..\:/work/general/111/general_demo/demo/app/src/main/res/drawable/btn_gray_999_radius_shape.xml" value="0.25" />
+        <entry key="..\:/work/general/111/general_demo/demo/app/src/main/res/drawable/btn_selector.xml" value="0.25" />
+        <entry key="..\:/work/general/111/general_demo/demo/app/src/main/res/drawable/btn_white_solid_gray_stoke_999_radius_shape.xml" value="0.25" />
+        <entry key="..\:/work/general/111/general_demo/demo/app/src/main/res/layout/activity_aisound.xml" value="0.371875" />
+        <entry key="..\:/work/general/111/general_demo/demo/app/src/main/res/layout/activity_cnendictation.xml" value="0.371875" />
+        <entry key="..\:/work/general/111/general_demo/demo/app/src/main/res/layout/activity_cnenesr.xml" value="0.371875" />
+        <entry key="..\:/work/general/111/general_demo/demo/app/src/main/res/layout/activity_ivw.xml" value="0.371875" />
+        <entry key="..\:/work/general/111/general_demo/demo/app/src/main/res/layout/activity_multilingualdictation.xml" value="0.371875" />
+        <entry key="..\:/work/general/111/general_demo/demo/app/src/main/res/layout/activity_xtts.xml" value="0.371875" />
+        <entry key="..\:/work/general/111/general_demo/demo/app/src/main/res/layout/fragment_local.xml" value="0.371875" />
+        <entry key="..\:/work/general/111/general_demo/demo/app/src/main/res/layout/fragment_local_cnenesr.xml" value="0.371875" />
+        <entry key="..\:/work/general/111/general_demo/demo/app/src/main/res/layout/fragment_local_ivw.xml" value="0.24427083333333333" />
+        <entry key="..\:/work/general/111/general_demo/demo/app/src/main/res/layout/fragment_player.xml" value="0.24427083333333333" />
+        <entry key="..\:/work/general/111/general_demo/demo/app/src/main/res/layout/fragment_player_aisound.xml" value="0.371875" />
+        <entry key="..\:/work/general/111/general_demo/demo/app/src/main/res/layout/fragment_record.xml" value="0.24427083333333333" />
+        <entry key="..\:/work/general/111/general_demo/demo/app/src/main/res/layout/fragment_record_cnenesr.xml" value="0.371875" />
+        <entry key="..\:/work/general/111/general_demo/demo/app/src/main/res/layout/fragment_record_ivw.xml" value="0.24427083333333333" />
+        <entry key="..\:/work/general/111/general_demo/demo/app/src/main/res/layout/fragment_save_local.xml" value="0.371875" />
+        <entry key="..\:/work/general/111/general_demo/demo/app/src/main/res/layout/fragment_save_local_aisound.xml" value="0.371875" />
+        <entry key="..\:/work/general/test/demo-master/app/src/main/res/layout/activity_cnesr.xml" value="0.371875" />
+        <entry key="..\:/work/general/test/demo-master/app/src/main/res/layout/activity_edbusiness.xml" value="0.371875" />
+        <entry key="..\:/work/general/test/demo-master/app/src/main/res/layout/activity_edcnen.xml" value="0.371875" />
+        <entry key="..\:/work/general/test/demo-master/app/src/main/res/layout/activity_esr.xml" value="0.371875" />
+        <entry key="..\:/work/general/test/demo-master/app/src/main/res/layout/activity_evad.xml" value="0.371875" />
+        <entry key="..\:/work/general/test/demo-master/app/src/main/res/layout/activity_ivw.xml" value="0.371875" />
+        <entry key="..\:/work/general/test/demo-master/app/src/main/res/layout/activity_main.xml" value="0.371875" />
+        <entry key="..\:/work/general/test/demo-master/app/src/main/res/layout/activity_ocr.xml" value="0.371875" />
+        <entry key="..\:/work/general/test/demo-master/app/src/main/res/layout/activity_rnnt.xml" value="0.371875" />
+        <entry key="..\:/work/general/test/demo-master/app/src/main/res/layout/activity_tradsimp.xml" value="0.371875" />
+        <entry key="..\:/work/general/test/demo-master/app/src/main/res/layout/activity_xtts30.xml" value="0.371875" />
+      </map>
+    </option>
+  </component>
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_1_8" default="true" project-jdk-name="1.8" project-jdk-type="JavaSDK" />
+</project>
